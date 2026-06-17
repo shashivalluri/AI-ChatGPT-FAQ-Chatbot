@@ -5,7 +5,7 @@ Main Streamlit application for the AI FAQ Chatbot.
 Uses TF-IDF vectorization and cosine similarity to match user queries
 with stored FAQ questions and return the best answer.
 
-Built for CodeAlpha AI Internship — Task 2
+Developed by Shashi Valluri
 """
 
 # ── Imports ──────────────────────────────────────────────────────────────
@@ -462,8 +462,7 @@ with st.sidebar:
             <h4>📌 Project Info</h4>
             <p>
                 <strong>Name:</strong> AI & ChatGPT FAQ Chatbot<br>
-                <strong>Task:</strong> CodeAlpha AI Internship — Task 2<br>
-                <strong>Type:</strong> NLP-based FAQ Chatbot
+                <strong>Type:</strong> NLP-based FAQ Chatbot<br>
             </p>
         </div>
         """,
@@ -703,7 +702,7 @@ st.markdown("---")
 st.markdown(
     """
     <div class="footer">
-        <p><strong>Built for CodeAlpha AI Internship — Task 2</strong></p>
+        <p><strong>Developed by Shashi Valluri</strong></p>
         <p>Powered by Python · Streamlit · Scikit-learn · NLTK</p>
         <p>© 2026 AI & ChatGPT FAQ Chatbot</p>
     </div>

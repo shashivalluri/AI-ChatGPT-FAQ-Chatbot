@@ -2,7 +2,7 @@
 
 An intelligent FAQ chatbot that answers frequently asked questions about Artificial Intelligence, Machine Learning, Deep Learning, NLP, Generative AI, ChatGPT, and related concepts. Built using Python, Streamlit, and NLP techniques.
 
-> **CodeAlpha AI Internship — Task 2**
+> Created and Developed by **Shashi Valluri**
 
 ---
 
@@ -62,8 +62,8 @@ AI_FAQ_Chatbot/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/ai-faq-chatbot.git
-cd ai-faq-chatbot
+git clone https://github.com/shashivalluri/AI-ChatGPT-FAQ-Chatbot.git
+cd AI-ChatGPT-FAQ-Chatbot
 ```
 
 ### 2. Create a Virtual Environment (Recommended)
@@ -211,7 +211,6 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 🙏 Acknowledgments
 
-- **CodeAlpha** — AI Internship Program
 - **Streamlit** — For the amazing web framework
 - **Scikit-learn** — For ML utilities
 - **NLTK** — For NLP tools
@@ -219,6 +218,7 @@ This project is open source and available under the [MIT License](LICENSE).
 ---
 
 <p align="center">
-  <strong>Built for CodeAlpha AI Internship — Task 2</strong><br>
-  Made with ❤️ using Python & Streamlit
+  <strong>Developed by Shashi Valluri</strong><br>
+  AI & ChatGPT FAQ Chatbot<br>
+  Built with Python, Streamlit, NLTK & Scikit-learn
 </p>
